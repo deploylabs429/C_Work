@@ -4,7 +4,7 @@ services:
   web:
     build:
       context: .
-      dockerfile: ./docker/web.Dockerfile
+      dockerfile: ./docker/dev/web.Dockerfile
     ports:
       - ${ServerPort}:${ServerPort}
       - 2345:2345 #delve debug normal
